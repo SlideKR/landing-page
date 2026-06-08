@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BiciUrbana | Cicletería urbana</title>
+    <meta
+      name="description"
+      content="BiciUrbana ofrece venta, taller y arriendo de bicicletas para moverte por la ciudad."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#inicio">BiciUrbana</a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Cicletería urbana</p>
+          <h1>Tu bicicleta, nuestra pasión.</h1>
+          <p>
+            Vendemos, repararemos y arreglamos tu movilidad diaria con un servicio cercano,
+            rápido y confiable.
+          </p>
+          <a class="button" href="#contacto">Agendar revisión</a>
+        </div>
+        <div class="hero-card">
+          <h2>Servicios destacados</h2>
+          <ul>
+            <li>Venta de bicicletas urbanas y eléctricas</li>
+            <li>Taller de mantenimiento express</li>
+            <li>Arriendo diario para recorrer la ciudad</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="servicios" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Nuestros servicios</p>
+          <h2>Soluciones para cada recorrido</h2>
+        </div>
+        <div class="grid-servicios">
+          <article class="service-card">
+            <h3>🔧 Taller de reparación</h3>
+            <p>Diagnóstico y mantención express para tu bici en poco tiempo.</p>
+          </article>
+          <article class="service-card">
+            <h3>🛒 Venta de bicicletas</h3>
+            <p>Urbanas, MTB y eléctricas con asesoría personalizada.</p>
+          </article>
+          <article class="service-card">
+            <h3>🔄 Arriendo diario</h3>
+            <p>Recorre la ciudad sin límites con opciones flexibles y seguras.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="nosotros" class="section about">
+        <div class="about-text">
+          <p class="eyebrow">Quiénes somos</p>
+          <h2>Más de 8 años promoviendo la movilidad sostenible</h2>
+          <p>
+            En BiciUrbana creemos que cada viaje puede ser más limpio, saludable y divertido.
+            Nuestro equipo apasionado por el ciclismo urbano te acompaña desde la elección de la
+            bicicleta hasta su mantención diaria.
+          </p>
+        </div>
+        <figure class="about-media">
+          <img src="images/local.svg" alt="Interior del local de BiciUrbana" />
+        </figure>
+      </section>
+
+      <section id="contacto" class="section contact-section">
+        <div class="contact-copy">
+          <p class="eyebrow">Contacto</p>
+          <h2>Agenda tu revisión</h2>
+          <p>Completa el formulario y te responderemos con la disponibilidad de tu visita.</p>
+        </div>
+        <form class="contact-form">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" placeholder="tu@email.com" required />
+
+          <label for="servicio">Tipo de servicio</label>
+          <select id="servicio" name="servicio" required>
+            <option value="">Selecciona una opción</option>
+            <option value="revision">Revisión</option>
+            <option value="taller">Taller</option>
+            <option value="arriendo">Arriendo</option>
+            <option value="venta">Venta</option>
+          </select>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 BiciUrbana · Todos los derechos reservados</p>
+    </footer>
+  </body>
+</html>
